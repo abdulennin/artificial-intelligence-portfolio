@@ -83,6 +83,8 @@ The final selected model was then compared against the decision tree and a major
 
 ![Neural Network Learning Curves](results/mlp_loss.png)
 
+![Neural Network Architecture](results/neural_network_architecture.png)
+
 The learning curves demonstrate how training and validation errors change as the neural networks learn from the data.
 
 ## Test Results
