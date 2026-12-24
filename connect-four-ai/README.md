@@ -11,6 +11,60 @@ This project explores adversarial search and intelligent decision-making by comp
 
 The objective was to evaluate the effectiveness, computational performance, and decision-making capabilities of both algorithms under a 15-second time constraint per move.
 
+
+## How It Works
+
+The project simulates a competition between two artificial intelligence agents playing Connect Four. Each agent uses a different strategy to determine its next move.
+
+### 1. Define the Game Environment
+
+Using the AIMA framework, the program identifies the current state of the board, available moves, player turns, and whether the game has ended in a win, loss, or draw.
+
+### 2. Evaluate the Board
+
+A scoring system was developed to help the alpha-beta agent recognize favorable and unfavorable positions.
+
+| Board Position | Score |
+|---|---:|
+| Winning position | +100,000 |
+| Three connected pieces with one empty space | +50 |
+| Two connected pieces with two empty spaces | +10 |
+| Piece in the center column | +3 |
+| Opponent's three pieces with one empty space | -50 |
+| Losing position | -100,000 |
+
+Positive scores encourage favorable positions, while negative scores help the agent recognize threats.
+
+### 3. Alpha-Beta Pruning
+
+This algorithm examines possible future moves and removes options that are unlikely to improve its decision.
+
+It works similarly to a chess player thinking several moves ahead while ignoring strategies that cannot produce a better outcome.
+
+### 4. Monte Carlo Tree Search (MCTS)
+
+Rather than relying on a predefined scoring system, this algorithm simulates many possible game outcomes.
+
+It uses the results of these simulations to identify promising moves and ultimately selects the most-visited option.
+
+### 5. Automate the Competition
+
+The program manages player turns, validates moves, monitors decision-making time, and automatically runs 30 games between the two agents.
+
+Each agent is given a maximum of 15 seconds per move.
+
+### 6. Evaluate Performance
+
+The performance of both algorithms is compared based on:
+
+- Number of games won
+- Average decision-making time
+- Search depth
+- Number of simulations
+
+The objective is to understand which decision-making approach performs better under limited time and computational resources.
+
+
 ## Methodology
 
 - Minimax search with alpha-beta pruning
