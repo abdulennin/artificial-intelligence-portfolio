@@ -1,0 +1,4 @@
+partition,benign,malignant,total
+train,214,127,341
+validation,71,43,114
+test,72,42,114

@@ -1,0 +1,12 @@
+{
+  "selected_width": 32,
+  "selected_epoch": 50,
+  "best_epoch_by_width": {
+    "8": 50,
+    "32": 50
+  },
+  "best_validation_loss_by_width": {
+    "8": 0.1020148044428455,
+    "32": 0.07619650319472752
+  }
+}
