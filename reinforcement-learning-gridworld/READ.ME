@@ -1,0 +1,52 @@
+# Homework 08
+
+Tabular Q-learning and value-iteration comparisons on Gridworlds B and C.
+
+## Setup and Commands
+
+Python used: 3.13.
+Run these commands from the homework08 folder:
+
+Install dependencies:
+python -m pip install -r requirements.txt
+
+Run tests:
+python -m unittest discover -s tests -v
+
+Run experiments:
+python src/main.py
+
+## Experiment Settings
+
+- 2,000 training episodes per run; maximum 200 transitions per episode.
+- Alpha = 0.1; gamma = 0.9; epsilon = 0.05 or 0.30.
+- Training seeds: 0–4 for each grid and exploration rate.
+- Greedy tie order: UP, RIGHT, DOWN, LEFT.
+- Exploration samples uniformly from all four actions.
+- Evaluation: 100 frozen greedy episodes at checkpoints
+  0, 500, 1000, 1500, and 2000, with stochastic movement active.
+
+Training and evaluation use separate random generators.
+Evaluation seed = 1000000 * grid_number + 10000 * run_seed + checkpoint.
+Grid numbers: B = 1, C = 2.
+Planning uses the same final-checkpoint evaluation seeds.
+
+Terminal updates use only the reward. Nonterminal time-limit
+transitions still bootstrap. Truncated evaluation returns omit
+later rewards. Value iteration uses synchronous sweeps and
+stops when the largest change is below 1e-8.
+
+## Outputs
+
+The results folder contains:
+
+- checkpoints.csv: Per-run checkpoint evaluations.
+- training_summary.csv: Transitions, pits, truncations, and unvisited pairs.
+- planning_baseline.csv: Planning values and evaluations.
+- seed0_policy_grids.csv: Seed 0 Q maxima and greedy actions.
+- state_action_visits.csv: Training visit counts.
+- final_summary.csv: Final means and sample standard deviations.
+- grid_B_learning.png and grid_C_learning.png: Learning curves.
+
+Plot error bars show sample SD across five run means.
+Q maxima are learned estimates, not exact policy values.
