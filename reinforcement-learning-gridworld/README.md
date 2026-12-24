@@ -95,6 +95,12 @@ Performance was evaluated periodically using 100 evaluation episodes per run, wi
 
 The learning curves show how the agent's performance changes as it gains experience. Error bars represent the sample standard deviation across five runs.
 
+![Gridworld Environments](results/gridworld_environments.png)
+
+The agent learns to navigate from the blue starting
+position to the green goal while avoiding red penalty
+locations and gray obstacles.
+
 ## Key Findings
 
 - Both Q-learning configurations learned effective navigation policies.
