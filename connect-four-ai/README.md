@@ -94,6 +94,18 @@ Each algorithm started 15 games to reduce the influence of first-move advantage.
 | Total Moves | 494 | 493 |
 | Average Search Effort | Depth 11.13 | 197,180 simulations |
 
+### Algorithm Win Comparison
+
+![Win Comparison](figures/chat-bar.png)
+
+### Computational Performance
+
+![Move Time Comparison](figures/chat-bar-2.png)
+
+### Search Algorithm Comparison
+
+![Search Algorithms](figures/Algorithms.svg)
+
 ## Key Findings
 
 - Alpha-beta pruning achieved a slightly higher win rate while using less time per move on average.
