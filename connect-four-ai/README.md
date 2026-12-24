@@ -96,11 +96,11 @@ Each algorithm started 15 games to reduce the influence of first-move advantage.
 
 ### Algorithm Win Comparison
 
-![Win Comparison](figuress/chat-bar.png)
+![Win Comparison](figuress/win_comparison.png)
 
 ### Computational Performance
 
-![Move Time Comparison](figuress/chat-bar-2.png)
+![Move Time Comparison](figuress/search_algorithms.png)
 
 ### Search Algorithm Comparison
 
