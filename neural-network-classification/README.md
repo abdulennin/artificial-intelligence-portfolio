@@ -1,4 +1,3 @@
-# Homework 09 — Exercise 5
 
 ## Setup and commands
 
